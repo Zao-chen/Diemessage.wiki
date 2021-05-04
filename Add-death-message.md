@@ -30,11 +30,15 @@
 完成了！试试看吧！
 
 
+
+
+
+
 The principle of the plugin is to intercept the original death message, and then replace it with your custom one
 
 For example, you need to customize the death message of Skeleton
 
-Step 1: get the original message
+**Step 1**: get the original message
 
 Enter your server, then generate a small white, and then be killed by him
 
@@ -44,19 +48,19 @@ You will find that there is one in the background of the server
 
 Yes, this is the original death message. Copy it (including your name)
 
-Step 2: replace the player's name
+**Step 2**: replace the player's name
 
 Open the configuration file of this plugin. After opening it, you will find a list. Add the things you just copied to the list
 
 Then change your name to% player%
 
-Step 3: customize the modified message
+**Step 3**: customize the modified message
 
 Add a line after the list, and this line writes the message you want to modify
 
 Similarly, the player name is replaced by% player%
 
-Step 4: overload plugins
+**Step 4**: overload plugins
 
 /diemessage reload
 

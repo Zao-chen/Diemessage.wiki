@@ -1,0 +1,1 @@
+The wiki of this plugin is divided into Chinese version and English version, and the English version is behind the Chinese version。

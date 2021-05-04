@@ -11,3 +11,13 @@
 **第四步**：重载插件
 /diemessage reload
 完成了！试试看吧！
+————————————
+You will find that each death message is fixed, but this plug-in supports random death messages! Let's take an example. You need to call up the empty message and randomly choose one of "XXX died somehow" and "XXX died suddenly"
+
+**Step 1**: find your previous message
+
+**Step 2**: add another random number you want later
+
+**Step 3**: add an or in front of it
+
+**Step 4**: reload plugin /diemessage reload is complete! Try it!

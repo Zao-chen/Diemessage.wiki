@@ -1,3 +1,8 @@
+`该插件的wiki分为中文版和英文版，英文版在中文版之后.`
+
+`The wiki of this plugin is divided into Chinese version and English version, and the English version is behind the Chinese version。`
+
+
 你会发现，每次死亡的消息是固定的，但是，这个插件支持随机死亡消息！
 我们举个例子，你需要让调出虚空的消息可以随机
 想要“xxx 不知怎么就一命呜呼了”和“xxx 猝死了”随机取一个

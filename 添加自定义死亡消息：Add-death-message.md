@@ -1,3 +1,7 @@
+`_该插件的wiki分为中文版和英文版，英文版在中文版之后._`
+
+`_The wiki of this plugin is divided into Chinese version and English version, and the English version is behind the Chinese version。_`
+
 插件的原理就是拦截原版的死亡消息，然后再用你自定义的替换掉它
 
 我们举个例子，你需要自定义被小白打死的死亡消息

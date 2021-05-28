@@ -3,6 +3,7 @@
 `The wiki of this plugin is divided into Chinese version and English version, and the English version is behind the Chinese version。`
 
 
+
 你会发现，每次死亡的消息是固定的，但是，这个插件支持随机死亡消息！
 我们举个例子，你需要让调出虚空的消息可以随机
 想要“xxx 不知怎么就一命呜呼了”和“xxx 猝死了”随机取一个
@@ -18,7 +19,7 @@
 
 完成了！试试看吧！
 
-————————————
+————————————————————————
 
 You will find that each death message is fixed, but this plug-in supports random death messages! Let's take an example. You need to call up the empty message and randomly choose one of "XXX died somehow" and "XXX died suddenly"
 

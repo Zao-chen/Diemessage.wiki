@@ -1,3 +1,10 @@
+插件地址:https://www.mcbbs.net/forum.php?mod=viewthread&tid=1194349
+
+plugin page:https://www.spigotmc.org/resources/diemessage-custom-death-message.91658/
+
+
+***
+
 是不是感觉原版死亡消息太单调了？没有乐趣？
 这个插件可以完美的解决这个问题！可以完全自定义死亡的消息！
 可以大大的增加服务器的游玩乐趣！

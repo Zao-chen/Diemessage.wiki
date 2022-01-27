@@ -36,8 +36,7 @@
 完成了！试试看吧！
 
 
-
-——————————————————————————————————————————————
+***
 
 
 The principle of the plugin is to intercept the original death message, and then replace it with your custom one

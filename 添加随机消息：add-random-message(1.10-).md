@@ -11,6 +11,8 @@
 第五步：现在，可以输出随机消息了！你可以以此类推加好多个死亡消息随机候选项！
 
 注意：你不能在死亡消息里使用“|”，因为他会被识别为分割
+
+
 **The death message that can be output when the player dies is randomly selected from the ones you set**
 Step 1: Update the plug-in to 1.10
 

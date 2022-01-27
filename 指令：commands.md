@@ -5,6 +5,9 @@
 /diemessage reload - 重载插件配置
 
 
+***
+
+
 /diemessage - look for help
 
 /diemessage info - Learn the informationand the plugin update
